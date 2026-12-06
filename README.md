@@ -14,11 +14,11 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 It writes `entry.png` (1024x1024, under 1 MiB) into the output directory. The output is
 fully deterministic: repeated runs produce byte-identical files.
 
-![badge](https://make.fun/badge/news-image-20261205.svg)
-![rank](https://make.fun/badge/news-image-20261205/yiyirosilah0/news-image-20261205/rank.svg)
-![reward](https://make.fun/badge/news-image-20261205/yiyirosilah0/news-image-20261205/reward.svg)
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/yiyirosilah0/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/yiyirosilah0/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
-Bounty: https://make.fun/bounty/news-image-20261205
+Bounty: [Sum up 5 December's world news in one image](https://make.fun/bounty/news-image-20261205)
 
 ## The five stories
 
